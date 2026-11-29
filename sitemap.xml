@@ -21,11 +21,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://menro.in/royal</loc>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://menro.in/vblack</loc>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>

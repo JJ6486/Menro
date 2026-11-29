@@ -1,1 +1,1 @@
-MENRO V5: Extract this ZIP and deploy the folder containing index.html to your existing Netlify site. V4 design and studio galleries retained; one approved model collage added per product. Model imagery is AI-generated. Verify size guide, stock and WhatsApp ordering before publishing.
+Menro.in website
