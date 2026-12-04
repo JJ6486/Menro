@@ -212,6 +212,62 @@
           padding: 30px 4%;
         }
       }
+      .looks {
+        display: grid;
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+        gap: 12px;
+      }
+      .looks a {
+        text-decoration: none;
+      }
+      .looks img {
+        width: 100%;
+        display: block;
+        border-radius: 4px;
+      }
+      .looks span {
+        display: block;
+        text-align: center;
+        font-size: 13px;
+        padding: 8px 0;
+      }
+      .benefits {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 18px;
+        border-top: 1px solid #444;
+        border-bottom: 1px solid #444;
+        padding: 22px 5%;
+        text-align: center;
+      }
+      .benefits small {
+        display: block;
+        color: #ccc;
+      }
+      .hero {
+        grid-template-columns: 1fr 1.5fr;
+      }
+      .hero h1 {
+        font-size: clamp(36px, 5vw, 72px);
+      }
+      @media (max-width: 650px) {
+        .hero {
+          grid-template-columns: 1fr;
+        }
+        .looks {
+          gap: 5px;
+        }
+        .hero .looks {
+          grid-row: 1;
+        }
+        .looks span {
+          font-size: 11px;
+        }
+        .benefits {
+          gap: 10px;
+          font-size: 13px;
+        }
+      }
     </style>
   </head>
   <body>
@@ -221,7 +277,8 @@
       /></a>
       <nav>
         <a href="#essentials">Essentials</a><a href="#vintage">Vintage</a
-        ><a href="#sizes">Size guide</a>
+        ><a href="#sizes">Size guide</a
+        ><a href="exchange.html">Exchange policy</a>
       </nav>
     </header>
     <div class="strip">FREE SHIPPING ACROSS KERALA</div>
@@ -237,49 +294,35 @@
             collection sells out, whichever comes first.
           </p>
         </div>
-        <div
-          style="
-            display: grid;
-            grid-template-columns: repeat(3, minmax(0, 1fr));
-            gap: 6px;
-          "
-        >
-          <a href="black.html"
-            ><img
-              src="assets/black.jpg"
-              alt="Essentials Black"
-              style="display: block; width: 100%"
-          /></a>
-          <a href="white.html"
-            ><img
-              src="assets/white.jpg"
-              alt="Essentials White"
-              style="display: block; width: 100%"
-          /></a>
-          <a href="navy.html"
-            ><img
-              src="assets/navy.jpg"
-              alt="Essentials Navy Blue"
-              style="display: block; width: 100%"
-          /></a>
+        <div class="looks">
           <a href="vblack.html"
             ><img
-              src="assets/vblack.jpg"
-              alt="Vintage Black"
-              style="display: block; width: 100%"
-          /></a>
-          <a href="vgreen.html"
+              src="assets/vblack-styles.jpg"
+              alt="MENRO Vintage Acid Wash Black: casual, smart casual and street style"
+            /><span>Acid Wash Black</span></a
+          ><a href="vgreen.html"
             ><img
-              src="assets/vgreen.jpg"
-              alt="Vintage Green"
-              style="display: block; width: 100%"
-          /></a>
-          <a href="vroyal.html"
+              src="assets/vgreen-styles.jpg"
+              alt="MENRO Vintage Acid Wash Green: casual, smart casual and street style"
+            /><span>Acid Wash Green</span></a
+          ><a href="vroyal.html"
             ><img
-              src="assets/vroyal.jpg"
-              alt="Vintage Royal Blue"
-              style="display: block; width: 100%"
-          /></a>
+              src="assets/vroyal-styles.jpg"
+              alt="MENRO Vintage Acid Wash Royal Blue: casual, smart casual and street style"
+            /><span>Acid Wash Royal Blue</span></a
+          >
+        </div>
+      </div>
+      <div class="benefits">
+        <div>
+          <strong>FREE SHIPPING</strong><small>Across Kerala</small>
+        </div>
+        <div>
+          <strong><a href="exchange.html">EASY 7-DAY SIZE EXCHANGE</a></strong
+          ><small
+            >First replacement shipping covered by MENRO. Customer pays return
+            shipping.</small
+          >
         </div>
       </div>
       <section id="essentials">
@@ -383,7 +426,8 @@
           Choose your colour, size and quantity, then send your order request
           through WhatsApp. We will confirm availability, payment and delivery
           details before you pay. Prepaid orders only. Free shipping within
-          Kerala. Contact us for exchange conditions before ordering.
+          Kerala.
+          <a href="exchange.html">Read our exchange policy before ordering.</a>
         </p>
         <a class="btn" href="https://wa.me/919961133303">CONTACT ON WHATSAPP</a>
       </section>
@@ -393,6 +437,7 @@
       <p>WEAR YOUR IDENTITY</p>
       <a href="https://www.instagram.com/menro.in/">Instagram @menro.in</a> ·
       <a href="https://wa.me/919961133303">WhatsApp</a>
+      <p><a href="exchange.html">Exchange, returns &amp; refunds</a></p>
       <p>© 2026 MENRO</p>
     </footer>
     <script>
